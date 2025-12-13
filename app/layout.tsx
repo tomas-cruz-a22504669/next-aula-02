@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
 import Header from '@/components/Header/Header'
+import Relogio from "@/components/Relogio/Relogio";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -40,7 +41,12 @@ export default function RootLayout({ children,}: Readonly<{children: React.React
                           w-full md:w-2/3 lg:w-1/2 xl:w-1/3">
           {children}
         </main>
-        <footer>DIW, {data.getFullYear()}</footer>
+        <footer>DIW, {data.getFullYear()}
+           <p>
+            <span>Hora atual: </span>
+            <Relogio />
+          </p>
+        </footer>
       </body>
     </html>
   );
