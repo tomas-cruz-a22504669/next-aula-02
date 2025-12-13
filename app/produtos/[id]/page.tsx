@@ -9,7 +9,6 @@ const fetcher = async (url: string) => {
   return res.json();
 };
 
-
 export default function ProdutoPage() {
   const { id } = useParams();
 
